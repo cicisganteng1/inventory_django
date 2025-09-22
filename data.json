@@ -1,0 +1,287 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$5LfLp0EtT8ozuczKBnCXNs$BsNs+VBnEklKSksBzqMd1DJ8sz4iHFn9QsCuz7S9W0s=",
+    "last_login": "2025-09-11T09:43:14.731Z",
+    "is_superuser": true,
+    "username": "MuhammadHeril",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-08-26T14:24:38.487Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$siSMg0ezoBaFNm66Psbq1C$XN9q5rSnGyL2CeKVND6WLoOAFowHynK3fsLOI2effq4=",
+    "last_login": "2025-08-28T12:50:49.987Z",
+    "is_superuser": true,
+    "username": "Ciciss",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-08-28T12:50:33.242Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$SgNqOUVR1Q4FYu3bxhw6pg$oTnaRJ8F9+nX6KbPh9pbiOmddccRSjlTjTIpk2K1MFc=",
+    "last_login": "2025-09-21T08:51:16.567Z",
+    "is_superuser": true,
+    "username": "Admin01",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-08-28T13:17:24.491Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$BnZBDWpW4EjRiDnkF6zMRa$lY8eR9ORVU170MAb3rlCswV/0K/QDhDFm28jlXOibGI=",
+    "last_login": "2025-08-29T13:03:40.759Z",
+    "is_superuser": true,
+    "username": "Admin02",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-08-29T13:03:14.158Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$HlhvRKFvln4DGBZno3lWp5$kvzhAnFktx1fMFnyikDrcgf0w1+UzZqJZvWoULiW9So=",
+    "last_login": "2025-08-29T15:19:13.139Z",
+    "is_superuser": true,
+    "username": "ADMIN1",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-08-29T14:22:10.373Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$tCtIOi22lHPLrbRHhytxfa$NFir6oTuQ6GVsT2z8wevh/hugIBq23+52gmAA1TzMg0=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "Cicisss",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-09-10T15:31:34.830Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "0l6tr76ciza7groai9ibaip1jhiwk7mv",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hB0Cgwu3XsGMgyjVA0kpV0Z726bdKHb_977bxVpmUtcukxxzOqsQB1-t0T8lLqB_KB6b5pbnacx6U3RO-362rK8Lrv7d1Col7VGiwhDOCIaT3wjlEQg1gzgnWMQn6xhdoAcIOVAnmkVkgmOcjhlqz5f1kk4EA:1uwO8R:IaRO7U4pTb0UYZJQJC4kYLfKvvp5W_NcCUbyiRnps2U",
+    "expire_date": "2025-09-24T16:57:31.946Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "2p3ca5i8yjtzodlh2suhizcj6f7izybo",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hB0Cgwu3XsGMgyjVA0kpV0Z726bdKHb_977bxVpmUtcukxxzOqsQB1-t0T8lLqB_KB6b5pbnacx6U3RO-362rK8Lrv7d1Col7VGiwhDOCIaT3wjlEQg1gzgnWMQn6xhdoAcIOVAnmkVkgmOcjhlqz5f1kk4EA:1urcmw:MNoJrynfPoRK_D9ykyTZVgvh4_XeAtwVyA0ghqS_zNs",
+    "expire_date": "2025-09-11T13:35:38.486Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "6j6napr5rubq02tm6u41swrfo97viko3",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQBf-FsyFACywevfcbCCyLVA0kpT0Z_92Q9KDXNzPvzXw49uKPTptfE7syyS6_Wwz4pDpAeoR6bxxb3bc18qHwk3a-tESv2-n-HZTQy6htNgRJ4Tzp2aElqcGCNNEgJKuiw4mMyMKCRnBiEslkckpFyGCVAfb5AtiQN0Q:1uwKOf:HKS5WDAbbNbrqn4RgjMRPBmzOnAkBmvcjL0E1KB2iUQ",
+    "expire_date": "2025-09-24T12:58:01.643Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9vqx1ild9ygu4vxcb21mlshdyi98bx0j",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hB0Cgwu3XsGMgyjVA0kpV0Z726bdKHb_977bxVpmUtcukxxzOqsQB1-t0T8lLqB_KB6b5pbnacx6U3RO-362rK8Lrv7d1Col7VGiwhDOCIaT3wjlEQg1gzgnWMQn6xhdoAcIOVAnmkVkgmOcjhlqz5f1kk4EA:1uweHn:MDT8pkhYqG8cskFJnyOzstWRvlAhrUp1DVAmZMZ0Ewo",
+    "expire_date": "2025-09-25T10:12:15.022Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "htsaub5uhytjg2uqxo570udn2hp215i9",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEd3rh07zcQYAapGkhKuzL-uzbpQrf3nHNfLMRtrWEbtIQZ2ZkpdvrdUswPajvAe2y3znNv6zInviv8oINfO9Lzcrh_BzWO-q2dBYvKUNbkEBQVnzFLnwyZJH3R4CYoQFHYgkUZkOANapH0JJyREtn7A_AEN7g:1urylY:JSbkOzPbdX3HleMROdm3X4ywxxNiFR69yZDgKAAMX1M",
+    "expire_date": "2025-09-12T13:03:40.768Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "u5yg9fir8ebcib7q9vj1hmwlmq57potb",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hB0Cgwu3XsGMgyjVA0kpV0Z726bdKHb_977bxVpmUtcukxxzOqsQB1-t0T8lLqB_KB6b5pbnacx6U3RO-362rK8Lrv7d1Col7VGiwhDOCIaT3wjlEQg1gzgnWMQn6xhdoAcIOVAnmkVkgmOcjhlqz5f1kk4EA:1v0Fmu:ylW-TgKORI4Z54CErnbfnN5zA6Z_Lptcm0mHopqVdOM",
+    "expire_date": "2025-10-05T08:51:16.573Z"
+  }
+},
+{
+  "model": "inventory.kategori",
+  "pk": 1,
+  "fields": {
+    "nama": "Perawatan"
+  }
+},
+{
+  "model": "inventory.barang",
+  "pk": 5,
+  "fields": {
+    "kode_barang": "SB01",
+    "nama_barang": "Sabun",
+    "kategori": 1,
+    "jumlah": 10001,
+    "lokasi": "JALAKN",
+    "tanggal_masuk": "2025-09-11",
+    "nama_tujuan_perusahaan": "PT>Ph"
+  }
+},
+{
+  "model": "inventory.barang",
+  "pk": 6,
+  "fields": {
+    "kode_barang": "SR01",
+    "nama_barang": "Rinso",
+    "kategori": 1,
+    "jumlah": 100000,
+    "lokasi": "JALAKN",
+    "tanggal_masuk": "2025-09-21",
+    "nama_tujuan_perusahaan": "PT>Ph"
+  }
+},
+{
+  "model": "inventory.transaksistok",
+  "pk": 6,
+  "fields": {
+    "barang": 5,
+    "tipe": "keluar",
+    "jumlah": 11111,
+    "tanggal": "2025-09-11",
+    "user": null
+  }
+},
+{
+  "model": "inventory.transaksistok",
+  "pk": 7,
+  "fields": {
+    "barang": 5,
+    "tipe": "keluar",
+    "jumlah": 11111,
+    "tanggal": "2025-09-19",
+    "user": null
+  }
+},
+{
+  "model": "inventory.transaksistok",
+  "pk": 8,
+  "fields": {
+    "barang": 5,
+    "tipe": "keluar",
+    "jumlah": 777777,
+    "tanggal": "2025-09-19",
+    "user": null
+  }
+},
+{
+  "model": "inventory.transaksistok",
+  "pk": 9,
+  "fields": {
+    "barang": 5,
+    "tipe": "keluar",
+    "jumlah": 199000,
+    "tanggal": "2025-09-19",
+    "user": null
+  }
+},
+{
+  "model": "inventory.transaksistok",
+  "pk": 10,
+  "fields": {
+    "barang": 5,
+    "tipe": "keluar",
+    "jumlah": 1000,
+    "tanggal": "2025-09-19",
+    "user": null
+  }
+},
+{
+  "model": "inventory.transaksistok",
+  "pk": 11,
+  "fields": {
+    "barang": 5,
+    "tipe": "masuk",
+    "jumlah": 10000,
+    "tanggal": "2025-09-19",
+    "user": null
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2025-08-26T14:25:50.687Z",
+    "user": [
+      "MuhammadHeril"
+    ],
+    "content_type": [
+      "inventory",
+      "kategori"
+    ],
+    "object_id": "1",
+    "object_repr": "Perawatan",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2025-08-28T16:36:16.910Z",
+    "user": [
+      "Admin01"
+    ],
+    "content_type": [
+      "inventory",
+      "kategori"
+    ],
+    "object_id": "1",
+    "object_repr": "Perawatan",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+}
+]

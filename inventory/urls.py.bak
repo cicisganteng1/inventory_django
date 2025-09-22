@@ -1,0 +1,14 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.daftar_barang, name='daftar_barang'),  # ⬅ default /
+    path('barang/', views.daftar_barang, name='daftar_barang'),
+    path('barang/tambah/', views.tambah_barang, name='tambah_barang'),
+    path('barang/edit/<int:pk>/', views.edit_barang, name='edit_barang'),
+    path('barang/hapus/<int:pk>/', views.hapus_barang, name='hapus_barang'),
+
+    path('transaksi/', views.transaksi_stok, name='transaksi_stok'),
+    path('transaksi/masuk/', views.transaksi_stok_masuk, name='transaksi_stok_masuk'),
+    path('transaksi/keluar/', views.transaksi_stok_keluar, name='transaksi_stok_keluar'),
+]

@@ -1,0 +1,38 @@
+from django import forms
+from .models import Barang, Kategori, TransaksiStok
+
+
+# ===================== BARANG =====================
+class BarangForm(forms.ModelForm):
+    class Meta:
+        model = Barang
+        fields = ['kode_barang', 'nama_barang', 'kategori', 'jumlah', 'lokasi']
+
+
+# ===================== KATEGORI =====================
+class KategoriForm(forms.ModelForm):
+    class Meta:
+        model = Kategori
+        fields = ['nama']
+
+
+# ===================== TRANSAKSI =====================
+class TransaksiStokForm(forms.ModelForm):
+    class Meta:
+        model = TransaksiStok
+        fields = ['barang', 'tipe', 'jumlah']  # tanggal auto dari model
+
+    def clean(self):
+        cleaned_data = super().clean()
+        barang = cleaned_data.get("barang")
+        tipe = cleaned_data.get("tipe")
+        jumlah = cleaned_data.get("jumlah")
+
+        # Validasi stok keluar
+        if barang and tipe == "keluar" and jumlah:
+            if jumlah > barang.jumlah:
+                raise forms.ValidationError(
+                    f"Stok {barang.nama_barang} tidak mencukupi. "
+                    f"Stok tersedia: {barang.jumlah}, diminta: {jumlah}."
+                )
+        return cleaned_data
